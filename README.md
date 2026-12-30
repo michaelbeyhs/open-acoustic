@@ -6,6 +6,7 @@ Control a **stock** Play Acoustic live from your laptop (or an iPad) over USB‑
 ![Unofficial](https://img.shields.io/badge/project-unofficial-orange)
 ![Web MIDI](https://img.shields.io/badge/tech-Web%20MIDI%20%2B%20SysEx-5c4ee5)
 ![Firmware](https://img.shields.io/badge/firmware-PA%201.4.00%20Build%2051-339933)
+![License: PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)
 
 ### ▶ [Try the Remote in your browser »](https://michaelbeyhs.github.io/open-acoustic/tools/pa-remote.html)
 
@@ -92,3 +93,9 @@ The firmware was captured from publicly reachable sources, identified as DSP5630
 ## Status & contributing
 
 Early but working. The biggest open items are in **`TODO.md`**; hardware‑verified corrections to the parameter/CC maps are especially welcome. Issues and PRs against `data/` and `docs/` are the easiest way to help.
+
+## License
+- **Code:** [PolyForm Noncommercial 1.0.0](LICENSE). Free to use, change and share for any noncommercial purpose (personal, hobby, research, education, non-profit). Commercial use needs a separate license: open an issue to ask.
+- **Documentation** (`docs/` and the Markdown write-ups): [CC BY-NC 4.0](docs/LICENSE).
+- **Not covered:** TC-Helicon's firmware graphics, fonts and text included for interoperability (`tools/pa-images.js`, `graphics/`, the firmware images in `docs/img/`, the firmware strings in `data/` and `legacy/`). See [NOTICE.md](NOTICE.md) for the full list.
+- **Contributing:** pull requests are welcome on the terms in [CONTRIBUTING.md](CONTRIBUTING.md).
